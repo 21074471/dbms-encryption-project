@@ -1,0 +1,2 @@
+Method,Records,Insert Time (s),Query Time (s),CPU Usage (%),Cipher Text Size (MB)
+Fernet,100000,35.11,36.46,4.7,112.7

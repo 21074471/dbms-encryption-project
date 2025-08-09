@@ -1,0 +1,2 @@
+Method,Records,Insert Time (s),Query Time (s),CPU Usage (%),Cipher Text Size (MB)
+RSA-2048,100000,510.98,4109.75,3.3,268.55

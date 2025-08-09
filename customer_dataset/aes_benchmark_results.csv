@@ -1,0 +1,2 @@
+Method,Records,Insert Time (s),Query Time (s),CPU Usage (%),Cipher Text Size (MB)
+AES-CBC,100000,23.29,14.66,12.7,39.8
